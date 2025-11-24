@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="popup.css">
+    <title>YT Sentiment</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>YT Analyst</h1>
+            <button id="theme-toggle" title="Mode Sombre/Clair">🌓</button>
+        </header>
+
+        <div class="controls">
+            <button id="analyze-btn" class="primary-btn">Analyser les commentaires</button>
+        </div>
+
+        <div id="loader" class="hidden">Analyse en cours...</div>
+        <div id="error-msg" class="hidden"></div>
+
+        <div id="results-area" class="hidden">
+            
+            <div class="stats-box">
+                <div class="stat-item">
+                    <span class="stat-val" id="score-pos">0%</span>
+                    <span class="stat-label">Positifs</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-val" id="total-count">0</span>
+                    <span class="stat-label">Analysés</span>
+                </div>
+            </div>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="Positif">Positif</button>
+                <button class="filter-btn" data-filter="Neutre">Neutre</button>
+                <button class="filter-btn" data-filter="Négatif">Négatif</button>
+            </div>
+
+            <ul id="comments-list"></ul>
+
+            <button id="copy-btn" class="secondary-btn">Copier les résultats</button>
+        </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
